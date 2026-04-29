@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sistemas numericos</title>
+    <link rel="stylesheet" href="../css/estilo1.css">
+</head>
+<body>
+    <div class="padre">
+        <header>
+            <table>
+                <tr>
+                    <td><div class="logo"><img src="../imagenes/Captura de pantalla 2026-04-20 142145.png" height="50px" width="65px"></div></td>
+                    <td><div class="titulo">SISTEMAS NUMERICOS</div></td>
+                </tr>
+            </table>
+        </header>
+        <nav>
+            <table>
+                <tr>
+                    <td><div class="caja"> <a href="../index.html">home</a></div></td>
+                    <td><div class="caja"><a href="definiciones.html">definicion</a></div></td>
+                    <td><div class="caja"><a href="personajes.html">personajes</a></div></td>
+                    <td><div class="caja"><a href="generaciones.html">generaciones</a></div></td>
+                    <td><div class="caja"><a href="so.html">sistemas operativos</a></div></td>
+                    <td><div class="caja"><a href="algoritmos.html">algoritmos</a></div></td>
+                    <td><div class="caja"><a href="#">sistemas numericos</a></div></td>
+                </tr>
+            </table>
+        </nav>
+        <section>
+<h2>BASE 2</h2>
+<p>El sistema numérico en base 2, comúnmente conocido como sistema binario, es un sistema posicional que utiliza únicamente dos símbolos para representar cualquier cantidad: el 0 y el 1. A diferencia del sistema decimal que utilizamos a diario (base 10), donde cada posición representa una potencia de diez, en el binario cada posición corresponde a una potencia de dos ($2^0, 2^1, 2^2$, etc.). Este sistema es el lenguaje fundamental de la informática, ya que los circuitos electrónicos de las computadoras funcionan mediante estados de encendido (1) o apagado (0), permitiendo procesar y almacenar información de manera lógica y eficiente.</p>
+<p>Estos son los pasos para comprender y convertir al sistema binario</p>
+<ol>
+<li>Identificación de la base y dígitos:
+El primer paso es comprender que en base 2 solo existen dos dígitos posibles: 0 y 1. Cada uno de estos dígitos se denomina bit (contracción de binary digit). Al ser una base menor que la decimal, se requieren más dígitos para representar el mismo valor; por ejemplo, el número decimal 5 se convierte en una combinación de tres posiciones en binario (101).</li>
+<li>Asignación de valores posicionales:
+Cada posición en un número binario tiene un valor que aumenta de derecha a izquierda, comenzando desde cero. Estos valores se calculan elevando la base 2 a la potencia de su posición. Así, la primera posición a la derecha vale $2^0 = 1$, la segunda $2^1 = 2$, la tercera $2^2 = 4$, la cuarta $2^3 = 8$, y así sucesivamente duplicando el valor anterior.</li>
+<li>Conversión de Decimal a Binario (Divisiones sucesivas):
+Para convertir un número decimal a binario, se divide el número entre 2 de forma repetida. En cada paso, se anota el residuo (que siempre será 0 o 1). El proceso continúa hasta que el cociente sea 0. El número binario resultante se obtiene leyendo todos los residuos en orden inverso, desde el último obtenido hasta el primero.</li>
+<li>Conversión de Binario a Decimal (Suma de potencias):
+Para realizar el proceso inverso, se toma cada dígito del número binario y se multiplica por el valor posicional que le corresponde (las potencias calculadas en el paso 2). Finalmente, se suman todos los resultados donde el bit sea un 1. Si el bit es un 0, esa posición no aporta valor a la suma final, simplificando el cálculo a la integración de las potencias de dos activas.</li>
+</ol>
+
+        </section>
+        <footer>
+            <h5>diseñado por: ariel benjamin apaza quispe - UMSA - 2026</h5>
+        </footer>
+    </div>
+</body>
+</html>
